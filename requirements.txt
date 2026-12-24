@@ -1,0 +1,4 @@
+langchain>=1,<2
+langchain_community
+langchain_ollama
+langgraph
